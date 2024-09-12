@@ -111,7 +111,10 @@ The Settings Screen allows users to customize their preferences and manage their
 - **Legal Checkout**: Describe what constitutes a legal checkout.
 - **Events**: Describe what events occur during each action and what is needed.
 
+##Assets
 ## 6. Assets
-- **Images**: List of required images.
-- **Sounds**: List of required sounds.
+- *Images*:
+   -![Disaster Image](images/disaster.jpeg)
+
+- *Sounds*: List of Required sounds.
 
