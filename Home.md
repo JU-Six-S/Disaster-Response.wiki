@@ -10,13 +10,60 @@
 - **Visual Style**: [e.g., Modern, Retro]
 - **Audio Style**: [e.g., Ambient, Action]
 
-## 3. Project Flow Screens and Flow
-- **Homepage Screen**: Description or image of the homepage.
-- **Main Menu**: Description or image of the main menu.
-- **Options**: Description or image of the options screen.
-- **Login**: Description or image of the login screen.
-- **Breaking News**: Description or image of the breaking news screen.
-- **Closing Credits**: Description or image of the closing credits screen.
+# 3. Project Flow Screens and Flow
+## 3.1 Project Flow
+### 3.1.1 **User Registration and Login**
+   - **Screens**: Registration, Login, Password Recovery
+   - **Flow**:
+     1. User registers with a valid email/phone number.
+     2. User logs in using credentials.
+     3. Two-factor authentication (optional).
+
+### 3.1.2 **Dashboard**
+   - **Screens**: User Dashboard, Admin Dashboard
+   - **Flow**:
+     1. Users are directed to their respective dashboards.
+     2. Overview of ongoing disaster responses, donation opportunities, and latest updates.
+
+### 3.1.3 **Donation Management**
+   - **Screens**: Donation Page, Payment Options, Donation Summary
+   - **Flow**:
+     1. Users select a donation option (money, goods).
+     2. Choose a payment method: Mobile Banking, Bank Transfer, Courier, International Transfer.
+     3. Confirmation and receipt generation.
+     4. Top donors and total donations displayed transparently.
+
+### 3.1.4 **Disaster Response and Relief**
+   - **Screens**: Disaster Alerts, Relief Requests, Volunteer Coordination
+   - **Flow**:
+     1. Real-time disaster alerts with detailed information.
+     2. Users can request relief or volunteer for disaster response.
+     3. Admin coordinates relief efforts and assigns volunteers.
+
+### 3.1.5 **Reports and Transparency**
+   - **Screens**: Donation Reports, Relief Distribution, Impact Analysis
+   - **Flow**:
+     1. Users can view reports on donations received and how they are disbursed.
+     2. Admin provides regular updates on disaster impact and relief efforts.
+
+---
+
+## 3.2 Screens Overview
+
+### 3.2.1 **Login & Registration**
+   - User-friendly forms for seamless access.
+
+### 3.2.2 **Dashboard**
+   - Personalized content based on user role (donor, volunteer, admin).
+
+### 3.2.3 **Donation Flow**
+   - Easy-to-navigate donation process with multiple payment options.
+
+### 3.2.4 **Disaster Response**
+   - Real-time alerts with actionable information.
+
+### 3.2.5 **Reports**
+   - Comprehensive and transparent reporting on all system activities.
 
 # 4. User Interface
 
