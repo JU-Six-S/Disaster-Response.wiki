@@ -4,6 +4,8 @@
 - **Team**: [Your Team Name]
 - **Title**: [Project Title]
 
+<img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/image2.webp" width="450" height="300" align="center">
+
 ## 2. Overview of the Project
 - **Description**: A brief description of the project story, target platform, visual style, and audio style.
 - **Target Platform**: [e.g., Web, Mobile, Desktop]
