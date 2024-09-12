@@ -1,8 +1,8 @@
 # Project Documentation
 
 ## 1. Team and Title Details
-- **Team**: [JU Six-S]
-- **Title**: [National Disaster Response System- **Title**: [Project Title]]
+- **Team**: JU Six-S
+- **Title**: National Disaster Response System
 ## 2. Overview of the Project
 - **Description**: A brief description of the project story, target platform, visual style, and audio style.
 - **Target Platform**: [e.g., Web, Mobile, Desktop]
