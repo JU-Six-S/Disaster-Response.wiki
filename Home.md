@@ -4,13 +4,16 @@
 - **Team**: [Your Team Name]
 - **Title**: [Project Title]
 
+
 <img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/image2.webp" width="450" height="300">
-<img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/" width="450" height="300">
+<img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/types%20of%20emergency%20alerts.webp" width="450" height="300">
+
+
 ## 2. Overview of the Project
-- **Description**: A brief description of the project story, target platform, visual style, and audio style.
-- **Target Platform**: [e.g., Web, Mobile, Desktop]
-- **Visual Style**: [e.g., Modern, Retro]
-- **Audio Style**: [e.g., Ambient, Action]
+- **Description**: National disaster alert and response system alerts users prior to any natural disaster and provides guidelines and training to prepare them for any upcoming disaster. The system also provides medical, rescue, volunteer services according to user's need 
+- **Target Platform**: Web, Mobile, Desktop
+- **Visual Style**:  Modern
+- **Audio Style**: 
 
 ## 3. Project Flow Screens and Flow
 - **Homepage Screen**: Description or image of the homepage.
