@@ -1,5 +1,5 @@
 ## Meeting 2 Agenda
-**Date/Location**: 15-September-2024 at 12:00 in CSE 203 (After Digital Image Processing Lab)
+**Date/Location**: 14-September-2024 at 10:00 am, Online (via Zoom/Google Meet)
 
 ### Reminders:
 1. The team has enrolled in GitHub and communication is being maintained through Discord.
