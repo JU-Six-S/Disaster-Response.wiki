@@ -1,5 +1,6 @@
 [View Meeting Agenda PDF](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Meeting%20Agenda%2001.pdf)
 [View Meeting Minute PDF](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Meeting%20Minutes%2001.pdf)
+[Meeting 2 Agenda](Meeting-2)
 
 ## Meeting 1 Agenda
 **Date/Location**: 5-September-2024 at 11:40 in CSE 203 (Software Engineering Lab)
