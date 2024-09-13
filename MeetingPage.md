@@ -53,10 +53,10 @@
 3. Initial project framework has been laid out, and interviews with respective personnel are ongoing.
 
 ### Decisions Needed:
--1. Finalize the Coding Standard:
+1. Finalize the Coding Standard:
 * Discuss the coding standards to be used throughout the project.
 * Allocate one/two team members to research and present coding standards.
--2. Required Tools for Documentation:
+2. Required Tools for Documentation:
 * Choose a documentation tool (e.g., Sphinx, JSDoc, or Doxygen).
 * Allocate team members to review and decide on tools based on their pros and cons.
 
