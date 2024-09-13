@@ -68,9 +68,9 @@
 2. Coding Standards Review:
 * Review and discuss two potential coding standards for the project.
 * Make a decision on which standard the team will adopt.
-1. Project Board and Repository:
+3. Project Board and Repository:
 * Confirm that a Trello board has been created, and all team members have been invited.
 * Ensure that the GitHub repository is set up with all team members added.
-3. Assign Roles:
+4. Assign Roles:
 * Assign team members responsible for ensuring the implementation of coding standards.
 * Assign team members responsible for maintaining documentation using the selected tools.
