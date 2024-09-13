@@ -162,11 +162,6 @@ The Settings Screen allows users to customize their preferences and manage their
 **Sounds:**- **Save Changes:** A sound indicating that changes have been successfully saved.
 - **Reset Confirmation:** A sound to confirm that settings have been reset to default.
 
-## 5. Usage
-- **User Login**: Describe the result of a user login.
-- **Legal Checkout**: Describe what constitutes a legal checkout.
-- **Events**: Describe what events occur during each action and what is needed.
-
 ## 6. Assets
 - **Images**: List of required images.
 - **Sounds**: List of required sounds.
