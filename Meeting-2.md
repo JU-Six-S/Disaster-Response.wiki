@@ -1,5 +1,5 @@
 ## Meeting 2 Agenda
-**Date/Location**: 14-September-2024 at 10:00 am, Online (via Zoom/Google Meet)
+**Date/Location**: 14-September-2024 at 08:00 pm, Online (via Zoom/Google Meet)
 
 ### Reminders:
 1. The team has enrolled in GitHub and communication is being maintained through Discord.
