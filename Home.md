@@ -3,11 +3,7 @@
 ## 1. Team and Title Details
 - **Team**: JU Six-S
 - **Title**: National Disaster Response System
-## 2. Overview of the Project
-- **Description**: A brief description of the project story, target platform, visual style, and audio style.
-- **Target Platform**: [e.g., Web, Mobile, Desktop]
-- **Visual Style**: [e.g., Modern, Retro]
-- **Audio Style**: [e.g., Ambient, Action]
+
 
 <img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/image2.webp" width="450" height="300">
 <img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/types%20of%20emergency%20alerts.webp" width="450" height="300">
