@@ -125,6 +125,48 @@ The National Disaster Response System SRS will serve as a guiding document throu
 5. **For Sales and Marketing Teams:**
    - Sales and marketing teams will utilize the SRS to highlight key features and benefits of the system, helping them communicate its importance and effectiveness to potential users and partners, including government agencies and relief organizations.
 
-### 1.4 Product Scope
+## 1.4 Purpose
+The National Disaster Response System (NDRS) aims to streamline disaster management by providing tools for early warnings, damage assessment, and resource allocation. Its purpose is to enhance the efficiency of disaster preparedness, response, and recovery, ultimately reducing the impact of disasters on communities.
 
-The National Disaster Response System (NDRS) is a
+## 1.4.1 Benefits and Objectives
+- **Enhancing Preparedness:** Provides training materials to help citizens and volunteers prepare for disasters.
+- **Real-Time Coordination:** Enables real-time communication between authorities and responders.
+- **Damage Reporting:** Allows users to report and assess damages to prioritize relief efforts.
+- **Efficient Response:** Automates disaster response to minimize delays and improve recovery.
+
+## 1.4.2 Alignment with Corporate Goals
+The NDRS supports national goals of improving disaster management infrastructure and reducing the human and economic impacts of disasters.
+
+## 1.4.3 Relating to Business Strategies
+By implementing the NDRS, governments can modernize disaster management processes, making them more efficient and responsive to community needs.
+
+## 1.5 Risk Definition
+The Software Requirement Specification for the National Disaster Response System (NDRS) outlines potential risks that may arise during the implementation and operation of the system. These risks include:
+
+- **Inadequate User Engagement:** Risk that citizens and volunteers may not actively use the platform for preparedness and response, reducing its overall effectiveness in disaster situations.
+- **Overload on Response Teams:** Risk that disaster management authorities and volunteers may face overwhelming workloads during large-scale disasters, impacting their ability to respond efficiently through the platform.
+- **Miscommunication Among Stakeholders:** Risk that different stakeholders, including government agencies, responders, and citizens, may misinterpret the system’s requirements, leading to misalignment in system usage and disaster response coordination.
+- **Failure to Utilize Training Modules:** Risk that users may not fully utilize the provided training materials, which could result in inadequate preparedness for handling real disaster situations.
+- **Security Breaches:** Risk that unauthorized access to sensitive data, such as citizen information and disaster reports, could compromise the security and integrity of the system, requiring strong cybersecurity measures.
+- **Changes in Disaster Protocols:** Risk that evolving disaster management protocols or government regulations may not be promptly reflected in the system, leading to outdated procedures and potentially ineffective disaster response efforts.
+- **System Downtime During Critical Events:** Risk that the platform may experience technical failures or downtime during major disaster events, preventing users from accessing vital information or reporting incidents when most needed.
+
+# Chapter 2: Overall Description
+
+## 2.1 User Classes and Characteristics
+The user classes of the National Disaster Response System (NDRS) are categorized as follows:
+
+1. **Citizens (Registered and General)**
+   - **Characteristics:**
+     - Browse the system for real-time information about ongoing or upcoming disasters.
+     - Access guidelines for disaster preparedness to minimize damage.
+     - Obtain emergency contacts based on their needs and location.
+     - Get information on active shelter centers based on incidents and location.
+     - Registered citizens can report incidents to get help from the disaster response team.
+     - Receive daily weather forecasts and alerts for probable incidents and emergency situations.
+     - Participate in relief collection activities by donating money, clothes, food, and other items.
+
+2. **Volunteers**
+3. **Disaster Response Team**
+4. **Government Authorities**
+5. **Administrators**
