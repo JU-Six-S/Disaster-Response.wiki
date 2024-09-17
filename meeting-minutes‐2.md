@@ -20,5 +20,5 @@
 ### Actions:
 | Task                        | Allocated Team Members    | Deadline      |
 |-----------------------------|---------------------------|---------------|     
-| Documentation Tool Research  | SM, SMN, MS               | 19-09-2024    |
+| Documentation Tool Research  | SM, SMN, MS               | 18-09-2024    |
 ---
