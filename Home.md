@@ -14,7 +14,7 @@
 - **Description**: National disaster response system alerts users prior to any natural disaster and provides guidelines and training to prepare them for any upcoming disaster. The system also provides medical, rescue, volunteer services according to user's need.
 - **Target Platform**: Web, Mobile, Desktop
 - **Visual Style**:  Modern
-- **Audio Style**: 
+- **Audio Style**: High-pitched, repeating siren or alert sound(for emergency alerts).
 
 # 3. Project Flow Screens and Flow
 ## 3.1 Project Flow
