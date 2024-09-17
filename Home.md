@@ -5,9 +5,12 @@
 - **Title**: National Disaster Response System
 - **Team Members**: Syeda Faria Sithi, Sadman Sakib Sarkar, Musfikus Salihin Sifat, Sunirmol Mollik, Sovon Mallick, Nasrin Akter Shimu
 
+<div style="text-align: center;">
 
 <img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/image2.webp" width="300" height="300">
+
 <img src="https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/types%20of%20emergency%20alerts.webp" width="300" height="300">
+</div>
 
 
 ## 2. Overview of the Project
