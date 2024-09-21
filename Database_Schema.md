@@ -1,4 +1,3 @@
-# Database Schema
 
 You can view or download the database schema from the following link:
 
