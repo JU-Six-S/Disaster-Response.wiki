@@ -10,14 +10,15 @@
 
 ## Team Name: JU_Six_S
 
-**Team Members:**
+##Team Members:
 
-- Syeda Faria Sithi
-- Sadman Sakib Sarkar
-- Musfikus Salihin Sifat
-- Sunirmol Mollik
-- Sovon Mallick
-- Nasrin Akter Shimu
+1. Sovon Mallick (SM) - 380
+2. Nasrin Akter Shimu (NA) -2211
+3. Sunirmol Mollik (SMN) - 386
+4. Sadman Sakib Sarkar (SS) -391
+5. Syeda Faria Sithi (SF) - 356
+6. Musfikus Salihin Sifat (MS) -392
+
 
 
 ## 2. Overview of the Project
