@@ -8,9 +8,8 @@
 </div>
 
 
-## 1. Team and Title Details
-- **Team**: JU Six-S
-- **Title**: National Disaster Response System
+## 1. Team Name: JU_Six_S
+
 - **Team Members**: Syeda Faria Sithi, Sadman Sakib Sarkar, Musfikus Salihin Sifat, Sunirmol Mollik, Sovon Mallick, Nasrin Akter Shimu
 
 
