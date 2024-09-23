@@ -21,13 +21,13 @@
 
 
 
-## 2. Overview of the Project
+##  Overview of the Project
 - **Description**: National disaster response system alerts users prior to any natural disaster and provides guidelines and training to prepare them for any upcoming disaster. The system also provides medical, rescue, volunteer services according to user's need.
 - **Target Platform**: Web, Mobile, Desktop
 - **Visual Style**:  Modern, colored text indicating it's importance
 - **Audio Style**: High-pitched, repeating siren or alert sound.
 
-# 3. Project Flow Screens and Flow
+## Project Flow Screens and Flow
 ## 3.1 Project Flow
 ### 3.1.1 **User Registration and Login**
    - **Screens**: Registration, Login, Password Recovery
