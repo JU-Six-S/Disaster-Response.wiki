@@ -10,7 +10,7 @@
 
 ## Team Name: JU_Six_S
 
-##Team Members:
+## Team Members:
 
 1. Sovon Mallick (SM) - 380
 2. Nasrin Akter Shimu (NA) -2211
@@ -28,21 +28,21 @@
 - **Audio Style**: High-pitched, repeating siren or alert sound.
 
 ## Project Flow Screens and Flow
-## 3.1 Project Flow
-### 3.1.1 **User Registration and Login**
+##  Project Flow
+###  **User Registration and Login**
    - **Screens**: Registration, Login, Password Recovery
    - **Flow**:
      1. User registers with a valid email/phone number.
      2. User logs in using credentials.
      3. Two-factor authentication (optional).
 
-### 3.1.2 **Dashboard**
+### **Dashboard**
    - **Screens**: User Dashboard, Admin Dashboard
    - **Flow**:
      1. Users are directed to their respective dashboards.
      2. Overview of ongoing disaster responses, donation opportunities, and latest updates.
 
-### 3.1.3 **Donation Management**
+###  **Donation Management**
    - **Screens**: Donation Page, Payment Options, Donation Summary
    - **Flow**:
      1. Users select a donation option (money, goods).
@@ -50,14 +50,14 @@
      3. Confirmation and receipt generation.
      4. Top donors and total donations displayed transparently.
 
-### 3.1.4 **Disaster Response and Relief**
+###  **Disaster Response and Relief**
    - **Screens**: Disaster Alerts, Relief Requests, Volunteer Coordination
    - **Flow**:
      1. Real-time disaster alerts with detailed information.
      2. Users can request relief or volunteer for disaster response.
      3. Admin coordinates relief efforts and assigns volunteers.
 
-### 3.1.5 **Reports and Transparency**
+###  **Reports and Transparency**
    - **Screens**: Donation Reports, Relief Distribution, Impact Analysis
    - **Flow**:
      1. Users can view reports on donations received and how they are disbursed.
@@ -65,26 +65,26 @@
 
 ---
 
-## 3.2 Screens Overview
+##  Screens Overview
 
-### 3.2.1 **Login & Registration**
+###  **Login & Registration**
    - User-friendly forms for seamless access.
 
-### 3.2.2 **Dashboard**
+###  **Dashboard**
    - Personalized content based on user role (donor, volunteer, admin).
 
-### 3.2.3 **Donation Flow**
+###  **Donation Flow**
    - Easy-to-navigate donation process with multiple payment options.
 
-### 3.2.4 **Disaster Response**
+###  **Disaster Response**
    - Real-time alerts with actionable information.
 
-### 3.2.5 **Reports**
+### **Reports**
    - Comprehensive and transparent reporting on all system activities.
 
-# 4. User Interface
+#  User Interface
 
-## 4.1 Main Dashboard
+##  Main Dashboard
 
 **Description:**
 The Main Dashboard serves as the central hub for users. It provides quick access to critical functions and displays essential information at a glance.
@@ -103,7 +103,7 @@ The Main Dashboard serves as the central hub for users. It provides quick access
 - **Alert Notification:** A brief, attention-grabbing sound plays when a new alert is received.
 - **Button Clicks:** Subtle sound effects to confirm actions (e.g., a soft chime).
 
-## 4.2 Alerts Screen
+##  Alerts Screen
 
 **Description:**
 The Alerts Screen lists all current and past alerts. Users can view details, acknowledge alerts, and filter by type or date.
@@ -120,7 +120,7 @@ The Alerts Screen lists all current and past alerts. Users can view details, ack
 - **New Alert Sound:** A distinct sound to notify users of incoming alerts.
 - **Acknowledge Action:** A confirmation sound when an alert is acknowledged.
 
-## 4.3 Resources Screen
+##  Resources Screen
 
 **Description:**
 The Resources Screen provides information on available resources, including emergency supplies, medical aid, and volunteer teams.
@@ -137,7 +137,7 @@ The Resources Screen provides information on available resources, including emer
 - **Resource Update:** A sound alert when resource statuses are updated.
 - **Search Function:** A sound indicating search completion or errors.
 
-## 4.4 Reports Screen
+## Reports Screen
 
 **Description:**
 The Reports Screen enables users to generate and view detailed reports on disaster response activities and resource usage.
@@ -154,7 +154,7 @@ The Reports Screen enables users to generate and view detailed reports on disast
 - **Report Generation:** A sound effect to indicate the start and completion of report generation.
 - **Error Notifications:** A distinct sound for any issues encountered during report generation.
 
-## 4.5 Settings Screen
+## Settings Screen
 
 **Description:**
 The Settings Screen allows users to customize their preferences and manage their account settings.
