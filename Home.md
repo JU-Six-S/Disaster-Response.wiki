@@ -8,10 +8,16 @@
 </div>
 
 
-## 1. Team Name: JU_Six_S
+## Team Name: JU_Six_S
 
-- **Team Members**: Syeda Faria Sithi, Sadman Sakib Sarkar, Musfikus Salihin Sifat, Sunirmol Mollik, Sovon Mallick, Nasrin Akter Shimu
+**Team Members:**
 
+- Syeda Faria Sithi
+- Sadman Sakib Sarkar
+- Musfikus Salihin Sifat
+- Sunirmol Mollik
+- Sovon Mallick
+- Nasrin Akter Shimu
 
 
 ## 2. Overview of the Project
