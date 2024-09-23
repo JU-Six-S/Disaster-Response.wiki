@@ -13,12 +13,12 @@
 
 ## Team Members:
 
-1. Sovon Mallick (SM) - 380
-2. Nasrin Akter Shimu (NA) -2211
-3. Sunirmol Mollik (SMN) - 386
-4. Sadman Sakib Sarkar (SS) -391
-5. Syeda Faria Sithi (SF) - 356
-6. Musfikus Salihin Sifat (MS) -392
+**1. Sovon Mallick (SM) - 380**
+**2. Nasrin Akter Shimu (NA) -2211**
+**3. Sunirmol Mollik (SMN) - 386**
+**4. Sadman Sakib Sarkar (SS) -391**
+**5. Syeda Faria Sithi (SF) - 356**
+**6. Musfikus Salihin Sifat (MS) -392**
 
 
 
