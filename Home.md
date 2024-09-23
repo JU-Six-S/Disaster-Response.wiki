@@ -163,7 +163,5 @@ The Settings Screen allows users to customize their preferences and manage their
 **Sounds:**- **Save Changes:** A sound indicating that changes have been successfully saved.
 - **Reset Confirmation:** A sound to confirm that settings have been reset to default.
 
-## 6. Assets
-- **Images**: List of required images.
-- **Sounds**: List of required sounds.
+
 
