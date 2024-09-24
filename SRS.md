@@ -114,11 +114,11 @@ The user classes of the National Disaster Response System (NDRS) are categorized
      - Participate in relief collection activities by donating money, clothes, food, and other items.
 
 2. **Volunteers**
-  - **Characteristics:**
-    - Volunteers access training modules and related materials to prepare themselves for any disaster.
-    - They receive alerts for probable disasters.
-    - They receive assistance request notifications and orders from the disaster response team.
-    - Volunteers communicate with the response team to share updates, report progress, and request support if needed.
+   - **Characteristics:**
+     - Volunteers access training modules and related materials to prepare themselves for any disaster.
+     - They receive alerts for probable disasters.
+     - They receive assistance request notifications and orders from the disaster response team.
+     - Volunteers communicate with the response team to share updates, report progress, and request support if needed.
 
 3. **Disaster Response Team**
 4. **Government Authorities**
