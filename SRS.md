@@ -1,13 +1,20 @@
-# Software Requirements Specification
-for
-National Disaster Response System
+# **Software Requirements Specification**  
+### for  
+## **National Disaster Response System**
 
-Sovon Mallick, Nasrin Akter Shimu, Sunirmol Mollik, Sadman Sakib Sarkar,  
-Syeda Faria Sithi, Musfikus Salihin Sifat  
-Department of Computer Science and Engineering  
-Jahangirnagar University  
+---
+
+**Sovon Mallick, Nasrin Akter Shimu, Sunirmol Mollik, Sadman Sakib Sarkar,**  
+**Syeda Faria Sithi, Musfikus Salihin Sifat**  
+
+**Department of Computer Science and Engineering**  
+**Jahangirnagar University**  
 Savar, Dhaka-1342  
-September 16, 2024  
+
+**September 16, 2024**
+
+---
+ 
 
 
 ## 1 Introduction
