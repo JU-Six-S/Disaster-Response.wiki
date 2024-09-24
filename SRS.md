@@ -7,9 +7,11 @@
 **Sovon Mallick, Nasrin Akter Shimu, Sunirmol Mollik, Sadman Sakib Sarkar,**  
 **Syeda Faria Sithi, Musfikus Salihin Sifat**  
 
-**Department of Computer Science and Engineering**  
-**Jahangirnagar University**  
-Savar, Dhaka-1342  
+<div align="center">
+  Department of Computer Science and Engineering  
+  Jahangirnagar University  
+  Savar, Dhaka-1342  
+</div> 
 
 **September 16, 2024**
 
