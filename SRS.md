@@ -135,3 +135,8 @@ The user classes of the National Disaster Response System (NDRS) are categorized
      - They send mass alerts, advisories, and instructions to the general public and response teams.
 
 5. **Administrators**
+   - **Characteristics:**
+     - Admins review reported incidents, verify them, and send them to the response team.
+     - They manage user accounts based on roles and verify provided information for important roles.
+     - Admins handle any reported issues to improve user experience.
+     - They connect general users with the disaster response team and other associated authorities.
