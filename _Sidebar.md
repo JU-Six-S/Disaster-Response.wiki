@@ -12,4 +12,6 @@
 ### Database
 - [Database_Schema](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Database_Schema%20.pdf)
 
+### Documentation Tool
+- [Javadoc Documentation Tutorial](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/javadoc_documentation.pdf)
 
