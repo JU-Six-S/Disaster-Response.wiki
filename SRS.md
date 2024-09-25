@@ -140,3 +140,6 @@ The user classes of the National Disaster Response System (NDRS) are categorized
      - They manage user accounts based on roles and verify provided information for important roles.
      - Admins handle any reported issues to improve user experience.
      - They connect general users with the disaster response team and other associated authorities.
+# User Needs
+
+The National Disaster Management System (NDRS) must address the needs of a diverse range of users to ensure effective disaster management and communication. The primary user categories and their specific needs are as follows:
