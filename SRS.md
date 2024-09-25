@@ -129,7 +129,7 @@ The user classes of the National Disaster Response System (NDRS) are categorized
 
 
 4. **Government Authorities**
-  - **Characteristics:**
+   - **Characteristics:**
      - Government authority tracks disaster conditions, analyzes the impact, and makes decisions to tackle it.
      - They coordinate national and regional response efforts and dispatch critical resources.
      - They send mass alerts, advisories, and instructions to the general public and response teams.
