@@ -121,11 +121,11 @@ The user classes of the National Disaster Response System (NDRS) are categorized
      - Volunteers communicate with the response team to share updates, report progress, and request support if needed.
 
 3. **Disaster Response Team**
- - **Characteristics:**
-  - The disaster response team receives verified reported incidents or disasters, analyzes them, and dispatches response units as necessary.
-  - They initiate relief collection activities when needed.
-  - They assess reported damages and allocate resources accordingly.
-  - They coordinate with NGOs, medical teams, rescue teams, and other organizations, and monitor their activities during disasters or incidents.
+  - **Characteristics:**
+     - The disaster response team receives verified reported incidents or disasters, analyzes them, and dispatches response units as necessary.
+     - They initiate relief collection activities when needed.
+     - They assess reported damages and allocate resources accordingly.
+     - They coordinate with NGOs, medical teams, rescue teams, and other organizations, and monitor their activities during disasters or incidents.
 
 4. **Government Authorities**
 5. **Administrators**
