@@ -9,7 +9,7 @@
 ### SRS
 - [SRS](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/National_Disaster_Response_System%20(revised%20and%20final).pdf)
 
-###Coding Standard
+### Coding Standard
 - [Coding Standard](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Coding_Standard.pdf)
 
 ### Database
