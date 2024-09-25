@@ -4,8 +4,13 @@
 
 ---
 
-**Sovon Mallick, Nasrin Akter Shimu, Sunirmol Mollik, Sadman Sakib Sarkar,**  
-**Syeda Faria Sithi, Musfikus Salihin Sifat**  
+**Team Members:**  
+1. Sovon Mallick  
+2. Nasrin Akter Shimu  
+3. Sunirmol Mollik  
+4. Sadman Sakib Sarkar  
+5. Syeda Faria Sithi  
+6. Musfikus Salihin Sifat  
 
 <div align="center">
   Department of Computer Science and Engineering  
@@ -114,32 +119,6 @@ The user classes of the National Disaster Response System (NDRS) are categorized
      - Participate in relief collection activities by donating money, clothes, food, and other items.
 
 2. **Volunteers**
-   - **Characteristics:**
-     - Volunteers access training modules and related materials to prepare themselves for any disaster.
-     - They receive alerts for probable disasters.
-     - They receive assistance request notifications and orders from the disaster response team.
-     - Volunteers communicate with the response team to share updates, report progress, and request support if needed.
-
 3. **Disaster Response Team**
-   - **Characteristics:**
-      - Disaster response team receives verified reported incidents or disasters, analyzes them, and notifies and dispatches response units as necessary.
-      - They initiate relief collection activities if needed.
-      - They assess reported damages and allocate resources accordingly.
-      - They coordinate NGOs, medical teams, rescue teams, and other organizations, and monitor their activities during any disaster or incident.
-
-
 4. **Government Authorities**
-   - **Characteristics:**
-     - Government authority tracks disaster conditions, analyzes the impact, and makes decisions to tackle it.
-     - They coordinate national and regional response efforts and dispatch critical resources.
-     - They send mass alerts, advisories, and instructions to the general public and response teams.
-
 5. **Administrators**
-   - **Characteristics:**
-     - Admins review reported incidents, verify them, and send them to the response team.
-     - They manage user accounts based on roles and verify provided information for important roles.
-     - Admins handle any reported issues to improve user experience.
-     - They connect general users with the disaster response team and other associated authorities.
-## 2.2 User Needs
-
-The National Disaster Management System (NDRS) must address the needs of a diverse range of users to ensure effective disaster management and communication. The primary user categories and their specific needs are as follows:
