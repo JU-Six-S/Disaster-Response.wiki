@@ -3,9 +3,11 @@
 - [Home](Home)
 ### Meetings
 
-- [Meeting 1](Meeting-1)
+- [Meeting 1](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting%20Minutes%2001.pdf)
 
-- [Meeting 2](Meeting-2)
+- [Meeting 2](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting%20Minutes-02.pdf)
+
+- [Meeting 3](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting_03_agenda.pdf)
 ### SRS
 - [SRS](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/National_Disaster_Response_System%20(revised%20and%20final).pdf)
 
