@@ -8,7 +8,7 @@
 - [Meeting 2](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting%20Minutes-02.pdf)
 
 - [Meeting 3](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting_03_agenda.pdf)
-- [Meeting 4 Agenda]()
+- [Meeting 4 Agenda](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting_Agenda_4.pdf)
 ### SRS
 - [SRS](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/National_Disaster_Response_System%20(revised%20and%20final).pdf)
 
