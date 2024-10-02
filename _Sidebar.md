@@ -3,12 +3,23 @@
 - [Home](Home)
 ### Meetings
 
-- [Meeting 1](Meeting-1)
+- [Meeting 1](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting%20Minutes%2001.pdf)
 
-- [Meeting 2](Meeting-2)
+- [Meeting 2](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting%20Minutes-02.pdf)
+
+- [Meeting 3](https://github.com/JU-Six-S/Disaster-Response/blob/2da2fe882245d275906dae2a3b223347325ab329/docs/Meeting_03_agenda.pdf)
+- [Meeting 4 Agenda](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Meeting_Agenda_4.pdf)
 ### SRS
 - [SRS](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/National_Disaster_Response_System%20(revised%20and%20final).pdf)
 
+### Coding Standard
+- [Coding Standard](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Coding_Standard.pdf)
 
+### Database
+- [Database_Schema](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Database_Schema%20.pdf)
 
+### Documentation Tool
+- [Javadoc Documentation Tutorial](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/javadoc_documentation.pdf)
 
+### Data Flow Diagram
+- [Data Flow Diagram](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/DFD_Level_1.png)
