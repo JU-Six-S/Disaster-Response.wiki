@@ -23,3 +23,7 @@
 
 ### Data Flow Diagram
 - [Data Flow Diagram](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Images/DFD_Level_1.png)
+
+
+### Integration Tool
+- [Integration testing](https://github.com/JU-Six-S/Disaster-Response/blob/48ed85d5680b458fa6b81e3c5d4574ccd7ae3825/Resources/Integration_Tool.pdf)
