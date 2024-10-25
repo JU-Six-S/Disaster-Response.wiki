@@ -31,4 +31,7 @@
 ### Integration Tool
 - [Integration Testing](https://github.com/JU-Six-S/Disaster-Response/blob/48ed85d5680b458fa6b81e3c5d4574ccd7ae3825/Resources/Integration_Tool.pdf)
 
+### Sprint One
+- [Sprint 01 Planning Meeting Minutes](https://github.com/JU-Six-S/Disaster-Response/blob/ffcbc09e47945b43c288c3a5503303906ded79f8/docs/Sprint%2001%20Planning%20Meeting%20Minutes.pdf)
+
 
