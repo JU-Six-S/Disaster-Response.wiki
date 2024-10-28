@@ -7,9 +7,7 @@ Nasrin Akter Shimu(NA)
 ## Meeting Frequency and Length
 Every other day, 30 minutes
 
-**Attendees**: Syeda Faria Sithi (SF), Nasrin Akter Shimu (NA), Sovon Mallick (SM), Sunirmol Mollik Nil (SMN), Musfikus Salihin Sifat (MS), Sadman Sakib Sarkar (SS) 
-
-
+ 
 
 ## Daily Task Progress
 1. **SF**: Started working on Get guidelines user interface.
