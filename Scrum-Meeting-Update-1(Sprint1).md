@@ -12,8 +12,10 @@ Every other day, 30 minutes
 
 
 ## Daily Task Progress
-1. Members assigned for Architectural Design Pattern research presented several design patterns for National Disaster Responce System(NDRS).
-2. Members selected 2 appropriate Design patterns(MVVM, MVP) for further research.
-3. Members researched about several Framework for NDRS and presented 2 frameworks(Android SDK, Flutter) that suits most.
-4. Members will further research about selected 2 frameworks.
-4. Members need extra time to design Data Flow Diagram level-2 for NDRS. 
+1. **SF**: Started working on Get guidelines user interface.
+2. **NA**: Started working on Manage Newsboard layout design. Forgot to keep track of time in toggl.
+3. **SM**: Working on Facilitate Training function of NDRS.
+4. **SMN**: Working on Inform Media functionality.
+5. **SS**: Creating Archive Data interface.
+6. **MS**: Working on Get Emergency Contact user interface.
+
