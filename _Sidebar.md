@@ -34,6 +34,6 @@
 ### Sprint One
 - [Sprint 01 Planning Meeting Minutes](https://github.com/JU-Six-S/Disaster-Response/blob/ffcbc09e47945b43c288c3a5503303906ded79f8/docs/Sprint%2001%20Planning%20Meeting%20Minutes.pdf)
 - [Scrum Meeting Update 1]()
-- [Scrum Meeting Update 2]()
+- [Scrum Meeting Update 2](docs/Scrum meeting update 2.pdf)
 
 
