@@ -35,5 +35,5 @@
 - [Sprint 01 Planning Meeting Minutes](https://github.com/JU-Six-S/Disaster-Response/blob/ffcbc09e47945b43c288c3a5503303906ded79f8/docs/Sprint%2001%20Planning%20Meeting%20Minutes.pdf)
 - [Scrum Meeting Update 1](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Scrum%20update%201.pdf)
 - [Scrum Meeting Update 2](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Scrum%20meeting%20update%202.pdf)
-
+- [Scrum Meeting Update 3](https://github.com/JU-Six-S/Disaster-Response/blob/180669c6a252a42cd86778e389c74744658290c4/docs/Scrum%20meeting%20update%203.pdf)
 
