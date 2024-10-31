@@ -18,7 +18,7 @@
 ### Database
 - [Database_Schema](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/Database_Schema%20.pdf)
 ### MVVM
-- [MVVM](https://github.com/JU-Six-S/Disaster-Response/blob/8c79f525313007a55daa12df198b921103e8a955/docs/MVVM)
+- [MVVM](https://github.com/JU-Six-S/Disaster-Response/blob/39e5f588f896c2b72c7bfad9084bbf7a16d3281c/docs/MVVM.pdf)
 
 ### Documentation Tool
 - [Javadoc Documentation Tutorial](https://github.com/JU-Six-S/Disaster-Response/blob/main/Resources/javadoc_documentation.pdf)
