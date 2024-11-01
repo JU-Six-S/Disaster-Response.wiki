@@ -38,4 +38,5 @@
 - [Scrum Meeting Update 1](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Scrum%20update%201.pdf)
 - [Scrum Meeting Update 2](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Scrum%20meeting%20update%202.pdf)
 - [Scrum Meeting Update 3](https://github.com/JU-Six-S/Disaster-Response/blob/180669c6a252a42cd86778e389c74744658290c4/docs/Scrum%20meeting%20update%203.pdf)
+- [Scrum Meeting Update 4](https://github.com/JU-Six-S/Disaster-Response/blob/39b23230daba14da23cc1f4a8a11c2bad9ccfcae/docs/Scrum%20meeting%20update%204.pdf)
 
