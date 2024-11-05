@@ -43,4 +43,4 @@
 
 ### Sprint Two
 - [Sprint 02 Planning Meeting Minutes](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Sprint-2%20Planning%20Meeting%20Minutes.pdf)
-
+- [Scrum Meeting Update 1]()
