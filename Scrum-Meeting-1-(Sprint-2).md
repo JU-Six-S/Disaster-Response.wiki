@@ -11,7 +11,7 @@ Every other day, 30 minutes
 
 ## Daily Task Progress
 
-|  |                                                                    |             |
+| Team Members |       Tasks I did yesterday                               |    Problems I faced          |   Task I will dotoday              |  
 |--------------------------------------------------------------------------|------------------------------|----------------------------------|     
 |   SF         | Created separate git branch for Notify real time alert feature and added toggl task      | None  | Design UI for the feature
 |   NA         | Created separate git branch for Report Incident feature and added toggl task| None       | Design UI for the feature
@@ -22,9 +22,9 @@ Every other day, 30 minutes
 ----
 
 <table >
-    <th>Team Members</th>
-    <th>Tasks I did yesterday  </th>
-    <th> Problems I faced </th>
-    <th> Task I will do today </th>
+    <th></th>
+    <th>  </th>
+    <th> </th>
+    <th>  </th>
 
 </table>
