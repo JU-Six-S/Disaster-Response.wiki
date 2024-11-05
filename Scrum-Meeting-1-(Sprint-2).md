@@ -14,7 +14,7 @@ Every other day, 30 minutes
 |  |                                                                    |             |
 |--------------------------------------------------------------------------|------------------------------|----------------------------------|     
 |           |       |   | 
-|   NA         | Created separate git branch for Report Incident feature and added toggl task| None       | Design UI for the feature
+|           | | None       | Design UI for the feature
 |   SM         | Created separate git branch for Assess Damage Reporting feature and added toggl task     | None  | Design UI for the feature
 |   SMN        | Created separate git branch for Coordinate Volunteer and NGO feature and added toggl task| None  | Design UI for the feature
 |   SS         | Created separate git branch for Make a Donation feature and added toggl task| None  | Design UI for the feature
@@ -34,8 +34,8 @@ Every other day, 30 minutes
     </tr>
 
     <tr>
-     <td> </td>
-     <td> </td>
+     <td>NA  </td>
+     <td>Created separate git branch for Report Incident feature and added toggl task </td>
      <td> </td>
      <td> </td>
     </tr>
