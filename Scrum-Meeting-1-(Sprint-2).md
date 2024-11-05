@@ -46,7 +46,7 @@ Every other day, 30 minutes
     </tr>
 
 <tr> 
-    <td>SS  |   | | </td>
+    <td>SS</td>
     <td> Created separate git branch for Make a Donation feature and added toggl task</td>
     <td>None </td>
     <td>Design UI for the feature </td>
