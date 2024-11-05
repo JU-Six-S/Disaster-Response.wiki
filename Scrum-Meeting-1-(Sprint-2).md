@@ -15,10 +15,10 @@ Every other day, 30 minutes
 |--------------------------------------------------------------------------|------------------------------|----------------------------------|     
 |           |       |   | 
 |           | | None       | Design UI for the feature
-|   SM         | Created separate git branch for Assess Damage Reporting feature and added toggl task     | None  | Design UI for the feature
-|   SMN        | Created separate git branch for Coordinate Volunteer and NGO feature and added toggl task| None  | Design UI for the feature
-|   SS         | Created separate git branch for Make a Donation feature and added toggl task| None  | Design UI for the feature
-|   MS         | Created separate git branch for Get shelter center Info feature and added toggl task| None  | Design UI for the feature 
+|   SM         | Created separate git branch for Assess Damage Reporting feature and added toggl task     | None  | Design UI for the feature|
+|   SMN        | Created separate git branch for Coordinate Volunteer and NGO feature and added toggl task| None  | Design UI for the feature|
+|   SS         | Created separate git branch for Make a Donation feature and added toggl task| None  | Design UI for the feature|
+|   MS         | Created separate git branch for Get shelter center Info feature and added toggl task| None  | Design UI for the feature |
 ----
 
 <table >
