@@ -43,6 +43,7 @@
 
 ### Sprint Two
 - [Sprint 02 Planning Meeting Minutes](https://github.com/JU-Six-S/Disaster-Response/blob/main/docs/Sprint-2%20Planning%20Meeting%20Minutes.pdf)
+- [Sprint 02 Retrospective Review Minutes](https://github.com/JU-Six-S/Disaster-Response/blob/f3ad5e14202551b14945387ce3d69899f8308793/Resources/Sprint_2_Retrospective_Review_Minutes%20.pdf)
 - [Scrum Meeting Update 1](https://github.com/JU-Six-S/Disaster-Response/blob/f1ac5d53ff3b6f03a0c123da85987327272f148c/Scrum%20Meeting%201%20(Sprint%202).pdf)
 - [Scrum Meeting Update 2](https://github.com/JU-Six-S/Disaster-Response/blob/59eb9bd60a781cd84c0c1a09ae9b093da99eed54/Resources/Scrum%20meeting%20update%2002.pdf)
 - [Scrum Meeting Update 3](https://github.com/JU-Six-S/Disaster-Response/blob/d4677f6b628a7b5deb805c17f3ced58a07be429e/Resources/Scrum_Meeting_Update_3.pdf)
